@@ -1,0 +1,6 @@
+# Build output (shipped as GitHub release assets, not committed)
+/dist/
+
+# Local scratch
+*.tmp
+*.log
